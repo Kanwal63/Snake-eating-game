@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <div class="game-header">
+            <div class="school-name">Shaheen school & coaching center</div>
+            <div class="phone-number">03138682068</div>
+        </div>
+        
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="500" height="500"></canvas>
+            
+            <div id="ui-bar">
+                <div class="player-info">Player: <span id="player-name"></span></div>
+                <div class="score-info">Skor: <span id="score">0</span></div>
+            </div>
+
+            <div id="start-screen">
+                <h1>Cyber Snake</h1>
+                <div class="form-group">
+                    <label for="name-input">Apna Naam Likhein:</label>
+                    <input type="text" id="name-input" placeholder="Yahan naam likhein..." maxlength="15">
+                </div>
+                <button id="start-button">Game Shuru Karein</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
